@@ -44,7 +44,7 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           fetch-depth: 0
-      - uses: trufflesecurity/trufflehog@0301dc36bd6762d2a20a8317ae00375eb5ba90a9 # main @ 2026-10-28
+      - uses: trufflesecurity/trufflehog@e32e7455a7cade3bf7e5d8497476e8598553ebea # main @ 2026-10-28
         with:
           path: ./
           base: ''
